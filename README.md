@@ -1,21 +1,27 @@
-# excel-power-query-projects
+# Excel Power Query Projects
 
 ## Overview
-This repository showcases practical data analytics projects using Microsoft Excel and Power Query.
+This repository demonstrates my practical data preparation, cleaning and transformation skills using Microsoft Excel Power Query.
 
-## Skills
-- Data extraction (ETL)
-- Data profiling
-- Data cleaning and preparation
-- Data transformation
-- Data quality validation
+## Skills Demonstrated
+
+### Data Importation
+- Importing data from multiple sources(txt, csv, pdf, xls).
+- Managing columns, headers and data types.
+
+### Data Cleaning and Preparation
+- Data profiling and quality assessment.
+- Handling missing values, errors, duplicates and inconsistencies(outliers).
+
+### Data Transformation
+- Numeric calculations and formatting.
+- Text extraction and formatting.
+- Date and time transformations.
+- Multiple column transformations.
 
 ## Tools
 - Microsoft Excel
 - Power Query
 
-## Objective
-Develop practical skills in importation, cleaning, transforming raw data into clean, reliable and analysis-ready datasets.
-
 ## Status
-Currently in development.
+Practical exercises In progress.

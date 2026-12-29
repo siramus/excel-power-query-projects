@@ -6,7 +6,7 @@ This repository demonstrates my practical data preparation, cleaning and transfo
 ## Skills Demonstrated
 
 ### Data Importation
-- Importing data from multiple sources(txt, csv, pdf, xls).
+- Importing data from multiple sources(txt, csv, pdf, xlsx).
 - Managing columns, headers and data types.
 
 ### Data Cleaning and Preparation
